@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-indigo-50: #eef2ff;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-200: #c7d2fe;
+  --color-indigo-300: #a5b4fc;
+  --color-indigo-400: #818cf8;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+  --color-indigo-800: #3730a3;
+  --color-indigo-900: #312e81;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #e2e8f0; /* slate-200 */
+  color: #334155; /* slate-700 */
+}
+
+/* Neumorphism Utilities */
+@layer utilities {
+  .neu-flat {
+    background: #e2e8f0;
+    box-shadow:  9px 9px 18px #c0c5cc,
+                 -9px -9px 18px #ffffff;
+  }
+  .neu-pressed {
+    background: #e2e8f0;
+    box-shadow: inset 9px 9px 18px #c0c5cc,
+                inset -9px -9px 18px #ffffff;
+  }
+  .neu-convex {
+    background: linear-gradient(145deg, #f2f8ff, #bec3ca);
+    box-shadow:  9px 9px 18px #c0c5cc,
+                 -9px -9px 18px #ffffff;
+  }
+  .neu-concave {
+    background: linear-gradient(145deg, #bec3ca, #f2f8ff);
+    box-shadow:  9px 9px 18px #c0c5cc,
+                 -9px -9px 18px #ffffff;
+  }
+  .neu-button {
+    background: #e2e8f0;
+    box-shadow:  5px 5px 10px #c0c5cc,
+                 -5px -5px 10px #ffffff;
+    transition: all 0.2s ease-in-out;
+  }
+  .neu-button:active {
+    box-shadow: inset 5px 5px 10px #c0c5cc,
+                inset -5px -5px 10px #ffffff;
+  }
+  .neu-button-primary {
+    background: #6366f1;
+    box-shadow:  5px 5px 10px #5457cd,
+                 -5px -5px 10px #7275ff;
+    transition: all 0.2s ease-in-out;
+  }
+  .neu-button-primary:active {
+    box-shadow: inset 5px 5px 10px #5457cd,
+                inset -5px -5px 10px #7275ff;
+  }
+  .neu-bot-bubble {
+    background: #e2e8f0;
+    box-shadow:  6px 6px 12px #c0c5cc,
+                 -6px -6px 12px #ffffff;
+  }
+  .neu-user-bubble {
+    background: #6366f1;
+    color: white;
+    box-shadow:  6px 6px 12px #c0c5cc,
+                 -6px -6px 12px #ffffff;
+  }
+}
